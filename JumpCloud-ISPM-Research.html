@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JumpCloud ISPM — Complete Research &amp; Analysis</title>
+  <style>
+    :root {
+      --text: #1a1a1f;
+      --muted: #5c5c66;
+      --border: #d4d4dc;
+      --bg: #fafafb;
+      --card: #ffffff;
+      --accent: #0066cc;
+      --critical: #c41e3a;
+      --high: #d97706;
+      --success: #15803d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+    }
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin: 0 0 0.5rem;
+      line-height: 1.25;
+    }
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin: 2.5rem 0 1rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 2px solid var(--border);
+    }
+    h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 1.75rem 0 0.75rem;
+    }
+    h4 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 1.25rem 0 0.5rem;
+    }
+    p { margin: 0.75rem 0; }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+    }
+    .meta p { margin: 0.25rem 0; }
+    nav.toc {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      margin: 1.5rem 0 2rem;
+    }
+    nav.toc h2 { margin-top: 0; border: none; font-size: 1rem; }
+    nav.toc ol { margin: 0; padding-left: 1.25rem; }
+    nav.toc li { margin: 0.35rem 0; }
+    nav.toc a { color: var(--accent); text-decoration: none; }
+    nav.toc a:hover { text-decoration: underline; }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1rem 0;
+      font-size: 0.875rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.5rem 0.65rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f0f0f4;
+      font-weight: 600;
+    }
+    tr:nth-child(even) td { background: #fafafa; }
+    blockquote {
+      margin: 1rem 0;
+      padding: 0.75rem 1rem;
+      border-left: 4px solid var(--accent);
+      background: var(--card);
+      color: var(--muted);
+      font-style: italic;
+    }
+    pre, code {
+      font-family: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, monospace;
+      font-size: 0.8rem;
+    }
+    pre {
+      background: #1e1e24;
+      color: #e8e8ed;
+      padding: 1rem;
+      border-radius: 6px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    ul, ol { margin: 0.5rem 0 0.75rem; padding-left: 1.5rem; }
+    li { margin: 0.35rem 0; }
+    a { color: var(--accent); }
+    .query-box {
+      background: #eef4fc;
+      border: 1px solid #b8d4f0;
+      border-radius: 6px;
+      padding: 1rem 1.25rem;
+      margin: 1rem 0;
+    }
+    .query-box strong { display: block; margin-bottom: 0.35rem; }
+    .badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 0.15rem 0.45rem;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+    .badge-critical { background: #fde8ec; color: var(--critical); }
+    .badge-high { background: #fef3e2; color: var(--high); }
+    .badge-win { background: #e6f4ea; color: var(--success); }
+    hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
+    .section-intro { color: var(--muted); font-size: 0.95rem; }
+    @media print {
+      body { max-width: 100%; padding: 1rem; background: white; }
+      nav.toc { break-after: page; }
+      h2 { break-after: avoid; }
+      table { font-size: 0.75rem; }
+    }
+  </style>
+</head>
+<body>
+
+<h1>JumpCloud ISPM — Complete Research &amp; Analysis Consolidation</h1>
+
+<div class="meta">
+  <p><strong>Document version:</strong> Consolidated from full conversation</p>
+  <p><strong>Date:</strong> June 16, 2026</p>
+  <p><strong>Scope:</strong> Identity Security Posture Management (ISPM) MVP for JumpCloud</p>
+  <p><strong>Sources:</strong> Competitive market research, strategy inputs, feature specification, Graph Explorer design, Figma deliverables</p>
+</div>
+
+<nav class="toc" aria-label="Table of contents">
+  <h2>Table of Contents</h2>
+  <ol>
+    <li><a href="#executive-summary">Executive Summary</a></li>
+    <li><a href="#strategy-inputs">Your Strategy Inputs (Locked Constraints)</a></li>
+    <li><a href="#query-1">Query 1: Competitive Analysis of ISPM in the Market</a></li>
+    <li><a href="#query-2">Query 2: Refined Analysis with MVP Scope</a></li>
+    <li><a href="#query-3">Query 3: Full ISPM Feature Specification (MVP)</a></li>
+    <li><a href="#query-4">Query 4: User Flows, Screen Designs &amp; UX Copy</a></li>
+    <li><a href="#query-5">Query 5: Graph Explorer Feature</a></li>
+    <li><a href="#figma">Figma Deliverables</a></li>
+    <li><a href="#open-questions">Open Questions &amp; Phase 2 Items</a></li>
+    <li><a href="#appendix-a">Appendix A: Complete Finding Catalog (56 Types)</a></li>
+    <li><a href="#appendix-b">Appendix B: Competitive Comparison Tables</a></li>
+  </ol>
+</nav>
+
+<!-- SECTION 1 -->
+<h2 id="executive-summary">1. Executive Summary</h2>
+
+<p><strong>Your goal:</strong> Build <strong>Identity Security Posture Management (ISPM)</strong> for JumpCloud, positioned for <strong>SMB IT admins</strong> managing enterprise-like requirements, with <strong>JumpCloud-only</strong> data, <strong>all JumpCloud-observable findings</strong>, <strong>recommend-only</strong> remediation in MVP, and <strong>ITDR already in place</strong>.</p>
+
+<p><strong>Market context:</strong> ISPM is an emerging category (2025–2026) focused on continuous <strong>discover → assess → prioritize → remediate</strong> for identity risk across human identities, non-human identities (NHIs), and increasingly AI agents. Major players include Okta ISPM, Microsoft Entra Identity Secure Score, CrowdStrike Falcon Identity Protection, Cisco Duo Advantage, Veza (ServiceNow), Permiso, Saviynt, and Silverfort.</p>
+
+<p><strong>JumpCloud's credible wedge:</strong> Practical, <strong>directory-native, cross-platform posture</strong> for IT generalists — not competing on Okta/Veza multi-cloud entitlement graphs in v1. Differentiation via <strong>device + identity correlation</strong>, <strong>actionable recommendations</strong>, and <strong>ISPM enriching existing ITDR</strong>.</p>
+
+<p><strong>Key deliverables produced:</strong></p>
+<ul>
+  <li>Competitive landscape analysis (8+ vendors)</li>
+  <li>56-finding MVP catalog (JumpCloud-scoped)</li>
+  <li>17 feature modules with KPI tiles, tables, actions</li>
+  <li>Graph Explorer feature (relationship + threat overlay)</li>
+  <li>Figma user flow + 5 screen pages (Circuit design system)</li>
+</ul>
+
+<p><strong>Note:</strong> Strategy Google Doc (<a href="https://docs.google.com/document/d/13VHtD33o8t_znuDRO9vmjmxqPPgskKMsnD8C1dAbtXM/edit">link</a>) was not accessible (sign-in required). Analysis is based on public market research + your stated constraints.</p>
+
+<!-- SECTION 2 -->
+<h2 id="strategy-inputs">2. Your Strategy Inputs (Locked Constraints)</h2>
+
+<table>
+  <thead>
+    <tr><th>Dimension</th><th>Your choice</th><th>Strategic implication</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Persona</strong></td><td>SMB IT admin (enterprise-facing)</td><td>UX must be checklist-driven, not SOC/analyst-driven</td></tr>
+    <tr><td><strong>MVP findings</strong></td><td>All findings</td><td>Means <strong>all JumpCloud-observable findings</strong>, not entire market ISPM catalog</td></tr>
+    <tr><td><strong>Integration</strong></td><td>JumpCloud-only</td><td>Posture from directory + SSO + device + policy — not multi-IdP graph</td></tr>
+    <tr><td><strong>Remediation</strong></td><td>Recommend-only (MVP)</td><td>Compete on clarity + prioritization, not one-click fix</td></tr>
+    <tr><td><strong>ITDR</strong></td><td>Already shipped</td><td>ISPM = hygiene layer feeding ITDR; not new detection product</td></tr>
+  </tbody>
+</table>
+
+<p><strong>JumpCloud public signals (from research):</strong></p>
+<ul>
+  <li>Stack Identity acquisition (ISPM, IGA, PAM, CIEM capabilities)</li>
+  <li>Breez team / ITDR investment</li>
+  <li>ISPM blog pillars: Comprehensive Discovery, Access Graphing, Just Enough Access (JEA), shadow AI guardrails</li>
+</ul>
+
+<!-- SECTION 3 -->
+<h2 id="query-1">3. Query 1: Competitive Analysis of ISPM in the Market</h2>
+
+<div class="query-box">
+  <strong>Your Query</strong>
+  Act as a team of researchers using the competitive-analysis skill and give insights on how ISPM is designed on other competitive products. Detailed information with comparison of features, highlights and drawbacks. Strategy doc: Google Doc link (ISPM strategy).
+</div>
+
+<h3>Analysis Approach</h3>
+<p>Applied competitive-analysis skill framework:</p>
+<ul>
+  <li>Fill-in-the-blank competitive table</li>
+  <li>Per-competitor deep dives (approach, target customer, differentiators, vulnerabilities, JumpCloud angle)</li>
+  <li>Battlecard format for sales enablement</li>
+  <li>Five research questions per competitor</li>
+  <li>Three differentiation angles for JumpCloud</li>
+</ul>
+
+<h3>What ISPM Means in the Market (2025–2026)</h3>
+<p>ISPM is <strong>not</strong> traditional IAM provisioning. It is continuous <strong>discover → assess → prioritize → remediate</strong> for identity risk across:</p>
+<ul>
+  <li>Human identities (employees, contractors, guests)</li>
+  <li>Non-human identities (service accounts, API keys, OAuth tokens, secrets)</li>
+  <li>Increasingly: <strong>AI agents</strong> and shadow AI OAuth grants</li>
+</ul>
+
+<h4>Analyst/vendor convergence on capability pillars</h4>
+<table>
+  <thead><tr><th>Pillar</th><th>What "good" looks like</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Unified discovery</strong></td><td>Inventory all identity types across IdP, cloud IAM, SaaS, on-prem AD</td></tr>
+    <tr><td><strong>Posture scoring</strong></td><td>Single score + trend line tied to actionable recommendations</td></tr>
+    <tr><td><strong>Risk detections</strong></td><td>MFA gaps, shadow admins, stale/orphan accounts, offboarding gaps, privilege creep, toxic entitlement combos</td></tr>
+    <tr><td><strong>Graph / context</strong></td><td>Relationships between identities, permissions, resources — not flat lists</td></tr>
+    <tr><td><strong>Prioritization</strong></td><td>Attack-chain or threat-informed ranking, not alphabetical findings</td></tr>
+    <tr><td><strong>Remediation</strong></td><td>One-click or workflow-driven fixes; low-risk automation, high-risk approval</td></tr>
+    <tr><td><strong>ITDR adjacency</strong></td><td>Posture findings enrich real-time threat detection</td></tr>
+  </tbody>
+</table>
+
+<h3>Competitive Comparison Matrix (ISPM Feature Lens)</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Capability</th>
+      <th>Okta ISPM</th>
+      <th>Microsoft Entra</th>
+      <th>CrowdStrike Falcon Identity</th>
+      <th>Cisco Duo Advantage</th>
+      <th>Veza (ServiceNow)</th>
+      <th>Permiso</th>
+      <th>Saviynt ISPM</th>
+      <th>Silverfort</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Primary posture model</strong></td><td>Dedicated ISPM + identity graph</td><td>Identity Secure Score + Entra Recommendations</td><td>ISPM + ITDR in Falcon platform</td><td>ISPM score + recommendations</td><td>Access Graph + entitlement intelligence</td><td>Universal Identity Graph (ISPM + ITDR)</td><td>AI-powered ISPM inside Identity Cloud</td><td>Inline auth protection + posture for AD/hybrid</td></tr>
+    <tr><td><strong>Posture score</strong></td><td>Risk-prioritized findings</td><td>Percentage score, daily refresh</td><td>Risk assessments + ZTA digest</td><td>Identity Security Posture Score with trend</td><td>Continuous risk scoring on entitlements</td><td>Threat-driven exposure (1,500+ signals)</td><td>KPI/benchmark-driven in data lake</td><td>Risk-based auth scoring</td></tr>
+    <tr><td><strong>Human identity coverage</strong></td><td>Strong (Okta + 3rd-party IdPs)</td><td>Strong within Entra/M365</td><td>AD, Entra, Okta</td><td>Duo-managed + hybrid/on-prem AD</td><td>Deep across 325+ integrations</td><td>50+ integrations</td><td>Broad human + machine inventory</td><td>Strong for AD-anchored users</td></tr>
+    <tr><td><strong>NHI / service accounts</strong></td><td>Core focus; unified NHI policy engine</td><td>Growing (Entra service principals)</td><td>Service account hygiene</td><td>Limited vs enterprise ISPM</td><td>Strong NHI module</td><td>Core focus (keys, secrets, tokens)</td><td>Strong (incl. AI agents, MCP servers)</td><td>Service account auth monitoring</td></tr>
+    <tr><td><strong>AI agent posture</strong></td><td><strong>Leader</strong> — Agent Discovery (OAuth, Salesforce Agentforce, browser SAM)</td><td>Emerging (Copilot/agent governance)</td><td>AI-SPM in Falcon Cloud</td><td>Not a primary ISPM story</td><td>AISPM module (NIST AI RMF)</td><td>Maps AI identities in Universal Graph</td><td>Extended to AI agents (2025)</td><td>Not primary</td></tr>
+    <tr><td><strong>Shadow admin detection</strong></td><td>Yes — explicit capability</td><td>Via privileged role recommendations</td><td>Misconfiguration + over-privileged accounts</td><td>AD privileged account cleanup</td><td>Toxic combos, SoD violations</td><td>Least-privilege minimization</td><td>Overprivileged account detection</td><td>Admin path protection</td></tr>
+    <tr><td><strong>MFA gap analysis</strong></td><td>Detect access without MFA, local accounts</td><td>MFA enrollment in Secure Score</td><td>Risk-based MFA extension</td><td><strong>Strong SMB story</strong></td><td>Missing MFA on apps/resources</td><td>MFA not used, key/password age</td><td>Policy violation detection</td><td><strong>Core strength</strong> — MFA everywhere incl. legacy</td></tr>
+    <tr><td><strong>Offboarding / stale access</strong></td><td>Offboarded users with active access</td><td>Lifecycle + access reviews (separate SKUs)</td><td>Zombie account removal</td><td>Dormant account control</td><td>Dormant account automation</td><td>Remove zombie/vendor identities</td><td>Orphan account ownership discovery</td><td>Account lifecycle via AD</td></tr>
+    <tr><td><strong>Visualization</strong></td><td>Identity graph (human → NHI → AI agents)</td><td>Recommendations dashboard + Secure Score trend</td><td>Attack path visibility (not full visual graph per dev docs)</td><td>Central dashboard</td><td><strong>Best-in-class</strong> authorization graph</td><td>Universal Identity Graph</td><td>Timeline views, Savi Copilot NL queries</td><td>Less graph, more inline enforcement</td></tr>
+    <tr><td><strong>Remediation</strong></td><td>Okta Workflows from detections</td><td>Manual + PIM/Conditional Access</td><td>JIT privileged access, real-time Entra protection</td><td>Policy recommendations; limited auto-fix</td><td>ITSM-triggered workflows (ServiceNow/Jira)</td><td>Automated least-privilege actions</td><td>Automated low-risk remediations</td><td>Real-time block/enforce MFA</td></tr>
+    <tr><td><strong>Multi-IdP / platform-neutral</strong></td><td><strong>Yes</strong> — reads Entra, AWS, Salesforce</td><td><strong>No</strong> — Entra-centric</td><td>Multi-source (AD, Entra, Okta)</td><td>Hybrid but Duo-centric</td><td>Yes — 325+ connectors</td><td>Yes — 50+ integrations</td><td>Yes — enterprise breadth</td><td>AD + cloud IdP</td></tr>
+    <tr><td><strong>ITDR bundled</strong></td><td>Adjacent; ISPM feeds context</td><td>Entra ID Protection, Defender</td><td><strong>Tight integration</strong></td><td>Duo Advantage bundles ISPM + ITDR</td><td>Mostly posture/governance</td><td><strong>ISPM + ITDR unified</strong></td><td>ITDR adjacent</td><td>ITDR via real-time auth</td></tr>
+    <tr><td><strong>Target customer</strong></td><td>Mid-market → enterprise</td><td>Microsoft shops, all sizes</td><td>Enterprise SOC teams</td><td><strong>SMB → mid-market</strong> ($6/user/mo)</td><td>Large enterprise</td><td>Enterprise / Fortune 500</td><td>Enterprise IGA buyers</td><td>Enterprise with heavy on-prem AD</td></tr>
+    <tr><td><strong>Pricing</strong></td><td>Premium add-on (enterprise sales)</td><td>Included in Entra licensing tiers</td><td>Premium platform module</td><td>Tiered SaaS per user</td><td>Enterprise</td><td>Enterprise</td><td>Platform bundle</td><td>Enterprise</td></tr>
+  </tbody>
+</table>
+
+<h3>Deep Dives by Competitor (Honest Assessment)</h3>
+
+<h4>1. Okta ISPM — Current Category Benchmark</h4>
+<p><strong>Their approach:</strong> Standalone ISPM above the IdP stack. Continuous scanning, identity graph visualization, attack-chain prioritization, remediation via Okta Workflows. Strong third-party connectors (Entra, AWS, Salesforce).</p>
+<p><strong>Highlights:</strong> Most mature AI agent discovery; platform-neutral; fast time-to-value; clear use cases (admin sprawl, MFA validation, offboarding gaps, NHI at scale).</p>
+<p><strong>Drawbacks:</strong> Expensive, enterprise-oriented; requires multiple integrations; remediation depends on Okta Workflows maturity; can feel like another dashboard.</p>
+<p><strong>JumpCloud angle:</strong> Okta ISPM assumes Okta as hub. JumpCloud wins by embedding ISPM inside the directory + device + access console SMB admins already use.</p>
+
+<h4>2. Microsoft Entra — "Free" Posture for Microsoft-Centric Orgs</h4>
+<p><strong>Their approach:</strong> Identity Secure Score + Entra Recommendations — daily evaluation against Microsoft best practices.</p>
+<p><strong>Highlights:</strong> Zero incremental product for Entra customers; actionable recommendations; Secure Score trend API; ties to Conditional Access, PIM, Identity Protection.</p>
+<p><strong>Drawbacks:</strong> Entra-only lens; score confusion; governance-heavy fixes; NHI/AI agent posture lags Okta; not designed for IT generalists.</p>
+<p><strong>JumpCloud angle:</strong> Cross-OS device + identity unified posture Entra-only vendors struggle to tell for Mac + Windows + Linux shops.</p>
+
+<h4>3. CrowdStrike Falcon Identity Protection — SOC-First ISPM</h4>
+<p><strong>Their approach:</strong> ISPM as part of Falcon platform — identity hygiene + dark web monitoring + correlation with endpoint/cloud telemetry.</p>
+<p><strong>Highlights:</strong> Single console for identity + endpoint + cloud; real-time Entra ID threat protection; strong for incident-driven buyers; dark web credential monitoring.</p>
+<p><strong>Drawbacks:</strong> Enterprise SOC buyer; posture secondary to detection; no visual attack-path graph (per dev docs); requires CrowdStrike investment.</p>
+<p><strong>JumpCloud angle:</strong> Compete on proactive hygiene for IT teams without 24/7 SOC.</p>
+
+<h4>4. Cisco Duo Advantage — Closest Mid-Market Comparator</h4>
+<p><strong>Their approach:</strong> ISPM + ITDR bundled in Duo Advantage ($6/user/mo). Posture score, MFA adoption tracking, on-prem AD visibility.</p>
+<p><strong>Highlights:</strong> SMB-friendly packaging; clear posture score narrative; strong MFA effectiveness story; AD Defense for legacy.</p>
+<p><strong>Drawbacks:</strong> Shallower ISPM depth; Duo-centric; weak AI agent / NHI governance narrative.</p>
+<p><strong>JumpCloud angle:</strong> Directory-native posture (users, groups, policies, devices) in one place — not auth-only.</p>
+
+<h4>5. Veza (ServiceNow) — Authorization Intelligence Leader</h4>
+<p><strong>Their approach:</strong> Patented Access Graph maps effective permissions across AD, Okta, AWS, GitHub, Snowflake, etc.</p>
+<p><strong>Highlights:</strong> Deepest permission-level visibility; strong compliance/audit; NHI + AISPM; ServiceNow-backed workflow remediation.</p>
+<p><strong>Drawbacks:</strong> Enterprise complexity and cost; overwhelming for SMB; long onboarding; less device + directory context.</p>
+<p><strong>JumpCloud angle:</strong> Practical SMB findings tied to JumpCloud-managed identities and devices — don't out-Veza Veza at launch.</p>
+
+<h4>6. Permiso — ISPM + ITDR in One Graph</h4>
+<p><strong>Their approach:</strong> Universal Identity Graph with threat-informed posture (1,500+ P0 Labs signals), runtime identity tracking.</p>
+<p><strong>Highlights:</strong> ISPM + ITDR unified; threat-driven prioritization; strong NHI inventory; behavioral baselining.</p>
+<p><strong>Drawbacks:</strong> Enterprise / Fortune 500 positioning; requires broad connectors; less directory admin friendly.</p>
+
+<h4>7. Saviynt ISPM — Governance-First Posture</h4>
+<p><strong>Their approach:</strong> ISPM inside converged Identity Cloud — data hygiene, access certifications, audit timelines, Savi Copilot.</p>
+<p><strong>Highlights:</strong> Ties posture to IGA outcomes; strong audit readiness; AI agents + MCP server coverage; identity data lake.</p>
+<p><strong>Drawbacks:</strong> IGA implementation weight (months); overkill unless customer already buys Saviynt; less real-time fix-this-today UX.</p>
+
+<h4>8. Silverfort — Protect Legacy, Not Graph Posture</h4>
+<p><strong>Their approach:</strong> Agentless inline protection for AD and hybrid auth — enforce MFA on "unprotectable" apps.</p>
+<p><strong>Highlights:</strong> Legacy protocol / NTLM / RDP protection; real-time enforcement; strong for on-prem AD-heavy enterprises.</p>
+<p><strong>Drawbacks:</strong> ISPM is means to enforcement, not standalone dashboard; weak SaaS entitlement graph; not aligned with cloud-native SMB buyers.</p>
+
+<h3>Feature Comparison: Market Expectations vs Vendor Strengths</h3>
+<table>
+  <thead><tr><th>Feature area</th><th>Market expectation</th><th>Who does it best</th><th>Common gap / drawback</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Posture score + trend</strong></td><td>Exec-friendly % with drill-down</td><td>Entra, Duo, Saviynt</td><td>Scores can be gamed or misaligned with real breach risk</td></tr>
+    <tr><td><strong>MFA gap detection</strong></td><td>Where is MFA missing or bypassable?</td><td>Okta ISPM, Duo, Silverfort</td><td>Many report enrollment not effectiveness</td></tr>
+    <tr><td><strong>Shadow / local admins</strong></td><td>Hidden privileged paths</td><td>Okta ISPM, Veza, Permiso</td><td>Requires deep graph — expensive and slow</td></tr>
+    <tr><td><strong>Offboarding validation</strong></td><td>Terminated user still has access</td><td>Okta ISPM, Veza lifecycle</td><td>Often separate from HRIS — stale data</td></tr>
+    <tr><td><strong>NHI governance</strong></td><td>Keys, tokens, service principals</td><td>Okta ISPM, Permiso, Veza</td><td>SMB customers don't know they need this until AI adoption</td></tr>
+    <tr><td><strong>AI agent discovery</strong></td><td>Shadow AI OAuth grants</td><td><strong>Okta ISPM (early leader)</strong></td><td>Most competitors immature</td></tr>
+    <tr><td><strong>Toxic entitlement combos</strong></td><td>SoD / privilege escalation paths</td><td>Veza, Saviynt</td><td>Requires fine-grained app permissions</td></tr>
+    <tr><td><strong>Automated remediation</strong></td><td>One-click fix</td><td>Okta Workflows, Veza→ServiceNow</td><td>High-risk changes need approval — automation often partial</td></tr>
+    <tr><td><strong>Device + identity correlation</strong></td><td>Risky user on risky device</td><td>CrowdStrike, Duo</td><td>Pure ISPM vendors ignore endpoint state</td></tr>
+    <tr><td><strong>Multi-cloud IAM</strong></td><td>S3/IAM MFA bypass, over-privilege</td><td>Okta ISPM (AWS connector)</td><td>JumpCloud SMB buyers may not have cloud IAM</td></tr>
+  </tbody>
+</table>
+
+<h3>Where JumpCloud Likely Sits Today (Honest)</h3>
+<table>
+  <thead><tr><th>Dimension</th><th>JumpCloud opportunity</th><th>Where likely behind today</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Unified admin UX</strong></td><td>Single console for directory + device + identity posture</td><td>Okta/Veza have years of graph UI investment</td></tr>
+    <tr><td><strong>SMB time-to-value</strong></td><td>Actionable findings without 50 integrations</td><td>Permiso/Okta assume enterprise connector sprawl</td></tr>
+    <tr><td><strong>Device + identity correlation</strong></td><td>Unique vs pure IdP ISPM vendors</td><td>Duo/CrowdStrike strong on device trust</td></tr>
+    <tr><td><strong>AI agent posture</strong></td><td>Early narrative (shadow AI blog)</td><td><strong>Okta ISPM EA</strong> ahead on agent discovery</td></tr>
+    <tr><td><strong>Cloud entitlement depth</strong></td><td>Can start JumpCloud-scoped</td><td>Veza/Okta AWS/Azure depth hard to match quickly</td></tr>
+    <tr><td><strong>ITDR</strong></td><td>Breez team + Stack Identity — converging</td><td>CrowdStrike/Permiso lead on real-time detection</td></tr>
+    <tr><td><strong>Posture score maturity</strong></td><td>Can define JumpCloud-native score</td><td>Entra/Duo have established score UX</td></tr>
+  </tbody>
+</table>
+
+<h3>Five Research Questions Per Competitor</h3>
+<h4>Okta ISPM</h4>
+<ol>
+  <li>What is included vs. add-on pricing for a 200-user org?</li>
+  <li>Which remediations are one-click vs. require Okta Workflows build?</li>
+  <li>How does Agent Discovery work without managed browser (SAM plugin)?</li>
+  <li>What Entra permissions are required and what data never leaves the tenant?</li>
+  <li>Can posture findings incorporate device compliance from non-Okta MDM?</li>
+</ol>
+
+<h4>Microsoft Entra</h4>
+<ol>
+  <li>Which recommendations require P2/PIM/Defender licenses to fix?</li>
+  <li>How does Identity Secure Score differ from Secure Score for Identity in practice?</li>
+  <li>What NHI/service principal posture is covered natively vs. gaps?</li>
+  <li>Can posture extend to non-Microsoft IdPs or Mac-centric environments?</li>
+  <li>What is mean time to remediate for top 10 findings in a 500-user tenant?</li>
+</ol>
+
+<h4>CrowdStrike Falcon Identity</h4>
+<ol>
+  <li>Is ISPM usable without Falcon EDR deployed broadly?</li>
+  <li>What posture findings are preventive vs. detection-only?</li>
+  <li>How are identity findings prioritized vs. endpoint alerts in the same queue?</li>
+  <li>What is the Entra real-time protection false-positive rate?</li>
+  <li>SMB packaging — is there a sub-500 user SKU?</li>
+</ol>
+
+<h4>Cisco Duo Advantage</h4>
+<ol>
+  <li>What specific ISPM findings exist beyond MFA adoption metrics?</li>
+  <li>How deep is authorization visibility vs. authentication events?</li>
+  <li>AD Defense posture — cloud-only customer value?</li>
+  <li>ITDR detections list — which map to posture gaps?</li>
+  <li>Competitive displacement: why Duo ISPM vs. native Entra Secure Score?</li>
+</ol>
+
+<h4>Veza / ServiceNow</h4>
+<ol>
+  <li>Time-to-value for &lt;10 SaaS apps vs. 100+ app estate?</li>
+  <li>Which remediations are automated post-ServiceNow acquisition?</li>
+  <li>AISPM — what AI agent types are discovered today?</li>
+  <li>Pricing model for mid-market (not Fortune 500)?</li>
+  <li>Overlap with ServiceNow IGA — duplicate or complementary?</li>
+</ol>
+
+<h3>Three Differentiation Angles JumpCloud Could Credibly Own</h3>
+<ol>
+  <li><strong>ISPM for the IT generalist, not the identity engineer</strong> — Prioritized checklists tied to JumpCloud policies (MFA, admin roles, device compliance, offboarding).</li>
+  <li><strong>Cross-platform posture: identity + device + access in one score</strong> — Directory state, MDM compliance, SSO app access, command/policy drift in one story.</li>
+  <li><strong>Right-sized AI agent guardrails for mid-market</strong> — Practical shadow-AI risks without full Universal Identity Graph on day one.</li>
+</ol>
+
+<h3>Sales Battlecard: JumpCloud vs. Okta ISPM</h3>
+<table>
+  <tbody>
+    <tr><td><strong>When you'll see them</strong></td><td>Customer on Okta Workforce + security team evaluating ISPM add-on</td></tr>
+    <tr><td><strong>Their pitch</strong></td><td>Best identity graph, AI agent discovery, multi-cloud posture</td></tr>
+    <tr><td><strong>Our counter</strong></td><td>You don't need another enterprise ISPM project — posture is built into the directory and devices you already manage</td></tr>
+    <tr><td><strong>Our strengths</strong></td><td>Unified JumpCloud admin UX; cross-OS device + identity; SMB time-to-value; no separate ISPM integration program</td></tr>
+    <tr><td><strong>Their genuine strengths</strong></td><td>AI agent discovery EA; AWS/Entra/Salesforce depth; Okta Workflows remediation</td></tr>
+    <tr><td><strong>Landmines</strong></td><td>Don't claim broader cloud entitlement graph than you ship; don't dismiss AI agent risk — Okta is ahead</td></tr>
+    <tr><td><strong>Proof points</strong></td><td>Stack Identity acquisition; ISPM blog (JEA, access graph); ITDR investment narrative</td></tr>
+  </tbody>
+</table>
+
+<h3>Strategic Implications for JumpCloud ISPM</h3>
+<table>
+  <thead><tr><th>Priority</th><th>Build / emphasize</th><th>De-prioritize (for MVP)</th></tr></thead>
+  <tbody>
+    <tr><td><strong>P0</strong></td><td>Posture score + top 10 findings (MFA gaps, admin sprawl, stale users, offboarding)</td><td>50+ third-party cloud connectors</td></tr>
+    <tr><td><strong>P0</strong></td><td>JumpCloud-native remediation recommendations</td><td>Full attack-path graph UI (initially; Graph Explorer in P2)</td></tr>
+    <tr><td><strong>P1</strong></td><td>Device + identity correlated findings</td><td>Enterprise ITSM workflow builder</td></tr>
+    <tr><td><strong>P1</strong></td><td>OAuth / shadow AI discovery (JumpCloud SSO + API visibility)</td><td>Competing with Permiso on 1,500 threat signals</td></tr>
+    <tr><td><strong>P2</strong></td><td>AWS/Azure entitlement posture; Graph Explorer; ITDR integration depth</td><td>Out-Veza authorization graph</td></tr>
+    <tr><td><strong>Phase 2</strong></td><td>Auto-remediate (low-risk); scheduled reports; custom thresholds; ITSM</td><td>Standalone SOC platform</td></tr>
+  </tbody>
+</table>
+
+<!-- SECTION 4 -->
+<h2 id="query-2">4. Query 2: Refined Analysis with MVP Scope</h2>
+
+<div class="query-box">
+  <strong>Your Strategy Constraints</strong>
+  <ul>
+    <li>Target persona: SMB IT admin for enterprise</li>
+    <li>MVP detection list: All findings</li>
+    <li>Integration scope: JumpCloud only</li>
+    <li>Remediation model: Recommend only for MVP</li>
+    <li>Relationship to ITDR: Already in place</li>
+  </ul>
+</div>
+
+<h3>Persona Fit</h3>
+<table>
+  <thead><tr><th>Competitor</th><th>Fit</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>Cisco Duo Advantage</td><td><span class="badge badge-win">High</span></td><td>Posture score, MFA adoption, AD cleanup — IT teams without identity engineers</td></tr>
+    <tr><td>Microsoft Entra Secure Score</td><td><span class="badge badge-win">High (if MS-heavy)</span></td><td>Free, familiar % score + recommendations</td></tr>
+    <tr><td>Okta ISPM</td><td>Low</td><td>Assumes integrations, Workflows, identity program maturity</td></tr>
+    <tr><td>Veza / Permiso / Saviynt</td><td>Very low</td><td>Enterprise IGA/SOC buyers; connector sprawl</td></tr>
+    <tr><td>CrowdStrike Falcon Identity</td><td>Low</td><td>SOC-first; posture secondary</td></tr>
+    <tr><td>Silverfort</td><td>Low–medium</td><td>Only if AD-heavy with legacy auth pain</td></tr>
+  </tbody>
+</table>
+
+<h3>"All Findings" in v1 — Scope Reality Check</h3>
+<blockquote>Every material identity posture gap JumpCloud can observe from its own directory, SSO, device, and policy data — prioritized and recommend-only.</blockquote>
+<p><strong>Positioning line for MVP:</strong> <em>Complete identity posture for everything you manage in JumpCloud — users, groups, MFA, SSO, devices, and policies — with prioritized recommendations. Not a multi-cloud entitlement graph (yet).</em></p>
+
+<h3>Findings OUT OF SCOPE for v1 (JumpCloud-only)</h3>
+<table>
+  <thead><tr><th>Out-of-scope finding</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>AWS IAM / S3 MFA bypass, over-privileged IAM roles</td><td>Requires AWS connector</td></tr>
+    <tr><td>Entra nested groups / Conditional Access gaps</td><td>Requires Entra read</td></tr>
+    <tr><td>Salesforce local accounts, GitHub token rotation</td><td>Requires SaaS connectors</td></tr>
+    <tr><td>AI agent OAuth via browser (shadow agents)</td><td>Okta SAM plugin model</td></tr>
+    <tr><td>Toxic entitlement combinations across 10 SaaS apps</td><td>Veza Access Graph</td></tr>
+    <tr><td>Dark web credential exposure</td><td>CrowdStrike / dedicated feeds</td></tr>
+  </tbody>
+</table>
+
+<h3>Recommend-Only MVP — Required Finding Detail</h3>
+<p>Each finding must include:</p>
+<ol>
+  <li><strong>Severity</strong> (Critical / High / Medium / Low)</li>
+  <li><strong>Why it matters</strong> (1 sentence, breach scenario)</li>
+  <li><strong>Who is affected</strong> (count + drill-down list)</li>
+  <li><strong>Recommended fix</strong> (numbered steps in JumpCloud UI)</li>
+  <li><strong>Effort estimate</strong> (5 min / 30 min / project)</li>
+  <li><strong>Link to ITDR</strong> (if correlated)</li>
+</ol>
+
+<h3>ITDR + ISPM Architecture</h3>
+<pre>ISPM (continuous hygiene, recommend-only)
+        ↓ enriches
+ITDR (real-time detection &amp; response) ← already live
+        ↓
+Single JumpCloud console for SMB IT admin</pre>
+
+<p><strong>ISPM → ITDR surfacing:</strong> When ITDR shows alert, display banner:<br>
+<em>Posture context: This user has 2 open ISPM findings (Admin without MFA, Non-compliant device). [View in ISPM]</em></p>
+
+<h3>Competitive Comparison Recalibrated to YOUR MVP</h3>
+<table>
+  <thead>
+    <tr><th>Capability</th><th>Okta ISPM</th><th>Entra</th><th>Duo</th><th>JumpCloud MVP</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>SMB IT admin fit</td><td>Poor</td><td>Good (MS shops)</td><td>Good</td><td><strong>Target fit</strong></td></tr>
+    <tr><td>JumpCloud-native findings</td><td>N/A</td><td>N/A</td><td>Partial</td><td><strong>Full</strong></td></tr>
+    <tr><td>Device + identity posture</td><td>Weak</td><td>Weak</td><td>Medium</td><td><strong>Strong potential</strong></td></tr>
+    <tr><td>All findings (market sense)</td><td>Yes (50+ integrations)</td><td>Entra-only</td><td>Medium depth</td><td><strong>No — JC-scoped only</strong></td></tr>
+    <tr><td>All findings (JC sense)</td><td>Requires JC integration</td><td>Requires JC integration</td><td>Partial</td><td><strong>Yes</strong></td></tr>
+    <tr><td>Auto-remediation</td><td>Workflows</td><td>Manual + links</td><td>Some</td><td><strong>No (MVP)</strong></td></tr>
+    <tr><td>ITDR bundled</td><td>Separate</td><td>Identity Protection</td><td>Bundled</td><td><strong>Already have</strong></td></tr>
+    <tr><td>Posture score UX</td><td>Risk-prioritized list</td><td>% Secure Score</td><td>Posture Score</td><td><strong>Must ship</strong></td></tr>
+    <tr><td>AI agent posture</td><td>Leader</td><td>Emerging</td><td>Weak</td><td><strong>Gap unless JC OAuth visibility</strong></td></tr>
+  </tbody>
+</table>
+
+<h3>MVP Risks to Flag Internally</h3>
+<table>
+  <thead><tr><th>Risk</th><th>Why it matters</th><th>Mitigation</th></tr></thead>
+  <tbody>
+    <tr><td>"All findings" overpromise</td><td>Sales vs. JumpCloud-only reality</td><td>Publish explicit finding catalog</td></tr>
+    <tr><td>Recommend-only fatigue</td><td>Admins want fixes</td><td>Phase 2 one-click for low-risk; checklist mode in MVP</td></tr>
+    <tr><td>No posture score on day 1</td><td>Entra/Duo set expectation</td><td>Ship single score + trend</td></tr>
+    <tr><td>Entra "good enough"</td><td>Microsoft-heavy SMBs</td><td>Lead with Mac/Linux + device compliance</td></tr>
+    <tr><td>ITDR overlap confusion</td><td>ISPM vs ITDR?</td><td>ISPM = prevent; ITDR = detect/respond</td></tr>
+    <tr><td>Missing AI agent findings</td><td>Okta ISPM EA narrative</td><td>Prioritize shadow AI app access if JC has OAuth data</td></tr>
+  </tbody>
+</table>
+
+<h3>Suggested MVP Packaging (PM/GTM)</h3>
+<p><strong>Product name framing:</strong> <em>JumpCloud Identity Security Posture</em> (ISPM as internal/category term)</p>
+<p><strong>Hero metrics on dashboard:</strong> Posture score (%); Critical / High open findings; Trend (30/90 days); Top 3 recommended actions this week</p>
+<p><strong>Explicit out-of-scope (v1 footnote):</strong> AWS / Azure IAM posture; Entra / Okta tenant misconfigurations; Automated remediation; Third-party SaaS entitlement graphs</p>
+
+<!-- SECTION 5 -->
+<h2 id="query-3">5. Query 3: Full ISPM Feature Specification (MVP)</h2>
+
+<div class="query-box">
+  <strong>Your Query</strong>
+  Based on findings and MVP scope, generate what all features have to be there for ISPM. Clear breakdown: Dashboard — data, KPI tiles, tables, actions. Pattern with all details and specifications.
+</div>
+
+<h3>Module 1: ISPM Home Dashboard</h3>
+<p><strong>Purpose:</strong> Single landing page — "How healthy is our identity posture, what's urgent, what should I fix this week?"</p>
+
+<h4>Data sources (JumpCloud-only)</h4>
+<table>
+  <thead><tr><th>Source</th><th>Data pulled</th></tr></thead>
+  <tbody>
+    <tr><td>Directory</td><td>Users, groups, admin roles, user state, last login, MFA enrollment</td></tr>
+    <tr><td>Policies</td><td>MFA policies, password policies, conditional access rules, session settings</td></tr>
+    <tr><td>SSO</td><td>Applications, assignments, login telemetry, per-app auth requirements</td></tr>
+    <tr><td>Devices</td><td>Compliance state, OS, last check-in, bound user, trust status</td></tr>
+    <tr><td>Commands/Policies</td><td>Device policy drift, failed deployments</td></tr>
+    <tr><td>ITDR (read-only)</td><td>Open alerts count, recent identity incidents correlated to findings</td></tr>
+    <tr><td>ISPM engine</td><td>Posture score, finding counts, severity, trend history, recommendation status</td></tr>
+  </tbody>
+</table>
+
+<h4>KPI tiles (6–7)</h4>
+<table>
+  <thead><tr><th>Tile</th><th>Metric</th><th>Drill-down</th></tr></thead>
+  <tbody>
+    <tr><td>Identity Posture Score</td><td>0–100%</td><td>Posture Score detail page</td></tr>
+    <tr><td>Critical Findings</td><td>Count</td><td>Findings list filtered Critical</td></tr>
+    <tr><td>High Findings</td><td>Count</td><td>Findings list filtered High</td></tr>
+    <tr><td>Open Findings (Total)</td><td>Count</td><td>Findings list</td></tr>
+    <tr><td>Resolved (30 days)</td><td>Count</td><td>Findings history</td></tr>
+    <tr><td>Affected Identities</td><td>Count</td><td>Identity inventory filtered</td></tr>
+    <tr><td>Active ITDR Alerts (Identity)</td><td>Count (optional 7th)</td><td>ITDR correlations</td></tr>
+  </tbody>
+</table>
+
+<h4>Panels</h4>
+<p><strong>Panel A — Priority Actions This Week (max 5):</strong> Priority rank; Finding title; Severity; Affected count; Effort (~5 min / ~30 min / Project); Status; Action: View recommendation. Sort: Severity × blast radius × age.</p>
+<p><strong>Panel B — Findings by Category:</strong> Authentication &amp; MFA; Privilege &amp; Admin; Lifecycle &amp; Offboarding; SSO &amp; Application Access; Device &amp; Identity; Policy &amp; Configuration — each with Open, Critical, High, Trend (7d).</p>
+<p><strong>Panel C — Recent Posture Changes:</strong> New finding; Resolved; Score change; Escalated; ITDR correlation (last 20 events).</p>
+
+<h4>Dashboard actions</h4>
+<table>
+  <thead><tr><th>Action</th><th>MVP</th></tr></thead>
+  <tbody>
+    <tr><td>View all findings</td><td>Yes</td></tr>
+    <tr><td>Export posture summary (PDF/CSV)</td><td>Yes</td></tr>
+    <tr><td>Acknowledge finding</td><td>Yes</td></tr>
+    <tr><td>Dismiss finding (reason + optional expiry)</td><td>Yes</td></tr>
+    <tr><td>Schedule report</td><td>Phase 2</td></tr>
+    <tr><td>Auto-remediate</td><td>No</td></tr>
+  </tbody>
+</table>
+
+<h3>Module 2: Posture Score &amp; Trends</h3>
+<table>
+  <thead><tr><th>Severity</th><th>Weight</th><th>Score impact</th></tr></thead>
+  <tbody>
+    <tr><td>Critical</td><td>10</td><td>−2 to −5 pts per finding</td></tr>
+    <tr><td>High</td><td>7</td><td>−1 to −3 pts</td></tr>
+    <tr><td>Medium</td><td>4</td><td>−0.5 to −1 pt</td></tr>
+    <tr><td>Low</td><td>1</td><td>−0.25 pt</td></tr>
+  </tbody>
+</table>
+<p>Base score: 100 minus weighted deductions, floor 0. RAG colors: Red &lt;50, Amber 50–79, Green 80+.</p>
+
+<h3>Module 3: Findings Hub</h3>
+<p><strong>Data per finding:</strong> finding_id, finding_type, title, description, category, severity, status, first_detected, last_seen, affected_count, affected_entity_type, score_impact, effort_estimate, recommendation_id, itdr_linked_alert_count, dismiss_reason, dismiss_expiry, ack_by, ack_at, resolved_at, resolved_by.</p>
+<p><strong>KPI tiles:</strong> Open; Critical; New (7d); Acknowledged; Avg age (days); MTTR (30d).</p>
+<p><strong>Master table columns:</strong> Severity; Finding; Category; Affected; Status; First detected; Last seen; Score impact; Effort; ITDR badge; Actions.</p>
+<p><strong>Bulk actions:</strong> Acknowledge selected; Export CSV; Dismiss (requires reason).</p>
+
+<h3>Module 4: Finding Detail &amp; Recommendation Panel</h3>
+<p><strong>Sections:</strong> Summary header; Why this matters; Affected entities table (25/page, export CSV); Recommendation (numbered Admin Console steps); Evidence/detection logic; Activity timeline.</p>
+<p><strong>Actions:</strong> Acknowledge; Mark in progress; Mark resolved; Dismiss; Re-evaluate now; Export affected list; View in ITDR; Copy recommendation. Auto-fix disabled in MVP.</p>
+
+<h3>Modules 5–17 (Summary)</h3>
+<table>
+  <thead><tr><th>Module</th><th>Key KPIs</th><th>Primary tables</th><th>Key actions</th></tr></thead>
+  <tbody>
+    <tr><td>5. Identity Inventory</td><td>Total identities; Admins; Without MFA; Open findings; ITDR alerts; Stale 90d</td><td>Identity list</td><td>Export; View findings; View ITDR</td></tr>
+    <tr><td>6. Access Graph → Graph Explorer</td><td>Toxic paths; Critical nodes; Linked ITDR; Top path risk</td><td>Graph canvas + node drawer</td><td>Export graph; View recommendation; Open in Admin</td></tr>
+    <tr><td>7. Admin Posture</td><td>Total admins; Without MFA; Inactive 30d+; Admin groups</td><td>Admin roster; Admin groups</td><td>Export audit report</td></tr>
+    <tr><td>8. MFA Posture</td><td>MFA coverage %; Admin MFA %; Exempt users; Password-only apps</td><td>MFA gap; Policy coverage; SSO app auth</td><td>Export MFA report</td></tr>
+    <tr><td>9. Lifecycle</td><td>Incomplete offboardings; Suspended with access; Stale 90d+</td><td>Offboarding gap; Stale accounts</td><td>Export offboarding audit</td></tr>
+    <tr><td>10. SSO &amp; Apps</td><td>Total apps; Without MFA; Over-provisioned; Unused 90d</td><td>App posture; OAuth grants; Shadow AI</td><td>Export app access report</td></tr>
+    <tr><td>11. Device + Identity</td><td>Admins on non-compliant devices; No device bound</td><td>Risky identity-device pairs</td><td>Export device-identity report</td></tr>
+    <tr><td>12. Policy &amp; Config</td><td>Open policy findings; Weak baseline; Disabled rules</td><td>Policy vs recommended state</td><td>Export config baseline</td></tr>
+    <tr><td>13. Reports</td><td>Reports generated 30d; Last executive report</td><td>Preset templates</td><td>Generate PDF/CSV</td></tr>
+    <tr><td>14. ITDR Integration</td><td>Active identity alerts; With posture context; Dual Critical+ITDR</td><td>Correlated alerts; High-risk identities</td><td>Cross-nav to ITDR/ISPM</td></tr>
+    <tr><td>15. Settings</td><td>—</td><td>Scan frequency; Scoring; Notifications; RBAC</td><td>Save; Test notification</td></tr>
+    <tr><td>16. Notifications</td><td>—</td><td>In-app feed</td><td>Mark read; Configure</td></tr>
+    <tr><td>17. Global UX</td><td>—</td><td>Left nav (14 items); Global search</td><td>—</td></tr>
+  </tbody>
+</table>
+
+<h3>Feature Priority Tiers</h3>
+<table>
+  <thead><tr><th>Tier</th><th>Modules</th></tr></thead>
+  <tbody>
+    <tr><td><strong>P0 — Launch</strong></td><td>Dashboard, Findings Hub, Finding Detail, Posture Score, ITDR correlation banner, Settings (basic), Notifications (Critical)</td></tr>
+    <tr><td><strong>P1 — Launch+30d</strong></td><td>Identity Inventory, Admin Posture, MFA Posture, Lifecycle, Reports (presets)</td></tr>
+    <tr><td><strong>P2 — +60d</strong></td><td>SSO &amp; Apps, Device + Identity, Policy &amp; Config, Graph Explorer, Weekly digest</td></tr>
+    <tr><td><strong>Phase 2</strong></td><td>Auto-remediate (low-risk), scheduled reports, custom thresholds, ITSM integration</td></tr>
+  </tbody>
+</table>
+
+<h3>MVP Feature Checklist</h3>
+<table>
+  <thead><tr><th>Feature area</th><th>KPI tiles</th><th>Tables</th><th>Actions</th><th>Recommend-only</th></tr></thead>
+  <tbody>
+    <tr><td>Dashboard</td><td>6–7</td><td>3 panels</td><td>View, export, acknowledge</td><td>Yes</td></tr>
+    <tr><td>Posture Score</td><td>4</td><td>2</td><td>Export, drill-down</td><td>Yes</td></tr>
+    <tr><td>Findings Hub</td><td>6</td><td>Master list</td><td>Ack, dismiss, export, re-evaluate</td><td>Yes</td></tr>
+    <tr><td>Finding Detail</td><td>Header metrics</td><td>Affected entities</td><td>Steps, resolve, dismiss, ITDR link</td><td>Yes</td></tr>
+    <tr><td>Finding Catalog</td><td>—</td><td>56 types</td><td>Per-finding recommendation</td><td>Yes</td></tr>
+    <tr><td>Graph Explorer</td><td>5</td><td>Graph + toxic paths</td><td>Export, view recommendation</td><td>Yes</td></tr>
+    <tr><td>ITDR Integration</td><td>4</td><td>2</td><td>Cross-nav only</td><td>Yes</td></tr>
+  </tbody>
+</table>
+
+<!-- SECTION 6 -->
+<h2 id="query-4">6. Query 4: User Flows, Screen Designs &amp; UX Copy</h2>
+
+<div class="query-box">
+  <strong>Your Query</strong>
+  Generate user flow and screen designs following Circuit design system. Local components where Circuit doesn't cover. Use ux-copy-toasty and writing-style for content.
+</div>
+
+<h3>Circuit Design System Components Used</h3>
+<ul>
+  <li>Page Header</li>
+  <li>Status Card (KPI tiles)</li>
+  <li>Data Table</li>
+  <li>Drawer (Finding detail)</li>
+</ul>
+
+<h3>Local Components (non-Circuit)</h3>
+<ul>
+  <li><code>Local/Affected identities</code> panel</li>
+  <li><code>GraphCanvas</code></li>
+  <li><code>GraphFiltersSidebar</code></li>
+  <li><code>NodeDetailsDrawer</code></li>
+  <li><code>PathExplanationPanel</code></li>
+</ul>
+
+<h3>UX Copy (Toasty / Writing Style)</h3>
+<table>
+  <thead><tr><th>Element</th><th>Copy</th></tr></thead>
+  <tbody>
+    <tr><td>Dashboard header</td><td>Identity posture</td></tr>
+    <tr><td>Dashboard subheader</td><td>Review posture score, top findings, and recommended actions for your org</td></tr>
+    <tr><td>Status card — score</td><td>Identity posture score (74%)</td></tr>
+    <tr><td>Status card — critical</td><td>Critical findings (3)</td></tr>
+    <tr><td>Status card — resolved</td><td>Resolved findings in past 30 days (18)</td></tr>
+    <tr><td>Findings header</td><td>Findings</td></tr>
+    <tr><td>Findings subheader</td><td>Filter and export identity posture findings for your org</td></tr>
+    <tr><td>Finding drawer title</td><td>Admins without MFA</td></tr>
+    <tr><td>Finding drawer body</td><td>Privileged accounts without Multi-Factor Authentication increase takeover risk</td></tr>
+    <tr><td>Posture score header</td><td>Posture score</td></tr>
+    <tr><td>Identity inventory header</td><td>Identity inventory</td></tr>
+    <tr><td>Identity inventory subheader</td><td>Review identities with open findings and related ITDR activity for your org</td></tr>
+  </tbody>
+</table>
+
+<h3>User Flow (Original)</h3>
+<pre>Launch → Admin opens ISPM → Dashboard
+Dashboard → Findings / Posture score / Priority action → Finding detail
+Findings → Export / Acknowledge / Dismiss
+Finding detail → Affected entities / Recommendation / ITDR link / Resolve
+Dashboard → Identity inventory / Admin / MFA / Lifecycle / SSO / Device / Reports / Settings
+ITDR ↔ Finding detail (posture context banner)</pre>
+
+<h3>Figma Screens Created</h3>
+<table>
+  <thead><tr><th>Page</th><th>Contents</th></tr></thead>
+  <tbody>
+    <tr><td>01 Dashboard</td><td>Page header, 6 Status Card KPIs, Priority actions Data Table, Findings by category panel</td></tr>
+    <tr><td>02 Findings</td><td>6 finding KPI Status Cards, Findings Data Table</td></tr>
+    <tr><td>03 Finding detail</td><td>Findings table + Circuit Drawer + Local/Affected identities table</td></tr>
+    <tr><td>04 Posture score</td><td>Score KPIs + Top score impacts table</td></tr>
+    <tr><td>05 Identity inventory</td><td>Inventory KPIs + Identities table</td></tr>
+  </tbody>
+</table>
+
+<!-- SECTION 7 -->
+<h2 id="query-5">7. Query 5: Graph Explorer Feature</h2>
+
+<div class="query-box">
+  <strong>Your Query</strong>
+  Include "Graph explorer" feature in ISPM — exact details of relationships and threat detection. Explore and give proper description for review.
+</div>
+
+<h3>Purpose</h3>
+<p>Graph Explorer gives an admin an <strong>exact, navigable explanation</strong> of "how you got here" by showing:</p>
+<ul>
+  <li><strong>Relationships</strong> between identities, admin roles, groups, SSO apps, devices, policies (JumpCloud-only)</li>
+  <li><strong>Threat detection context</strong> from existing ITDR</li>
+  <li><strong>ISPM posture context</strong> (findings + recommendation links) for nodes/paths shown</li>
+</ul>
+<p>Focus: <strong>explainability + prioritization</strong>, not auto-remediation.</p>
+
+<h3>Entry Points</h3>
+<ul>
+  <li>Findings → "View relationship graph" on any finding</li>
+  <li>Dashboard → clicking KPI tile (e.g., Critical findings)</li>
+  <li>Identity inventory → row → "Open in graph"</li>
+  <li>Finding detail → "View relationships graph"</li>
+</ul>
+
+<h3>Nodes (V)</h3>
+<ul>
+  <li>User (human)</li>
+  <li>Admin capability (derived from JumpCloud admin role)</li>
+  <li>Group</li>
+  <li>SSO Application</li>
+  <li>Device</li>
+  <li>Policy (MFA and security policy objects)</li>
+  <li>Finding (optional; "Show findings overlay" enabled)</li>
+  <li>ITDR Alert (optional; when exists)</li>
+</ul>
+
+<h3>Edges (E)</h3>
+<ul>
+  <li>User → MemberOf → Group</li>
+  <li>Group → GrantsAccessTo → SSO App</li>
+  <li>User → BoundTo → Device</li>
+  <li>User/Group → GovernedBy → Policy</li>
+  <li>User → Holds → Admin capability</li>
+  <li>Identity → TriggersFinding → Finding (overlay)</li>
+  <li>Identity/App/Device → LinkedTo → ITDR Alert (threat overlay)</li>
+  <li>Optional: App → Requires → MFA; Policy → Enforces → App access behavior</li>
+</ul>
+
+<h3>KPI Tiles</h3>
+<table>
+  <thead><tr><th>Tile</th><th>Description</th></tr></thead>
+  <tbody>
+    <tr><td>Toxic paths found</td><td>Count of highlighted paths matching toxic combination templates</td></tr>
+    <tr><td>Critical nodes</td><td>Nodes involved in Critical/High findings (overlay on)</td></tr>
+    <tr><td>Linked ITDR alerts</td><td>Nodes with ITDR correlations</td></tr>
+    <tr><td>Top path risk</td><td>Highest risk score among highlighted paths (0–100)</td></tr>
+    <tr><td>Expanded nodes</td><td>Count currently loaded (performance limit indicator)</td></tr>
+  </tbody>
+</table>
+
+<h3>Graph Canvas Behaviors</h3>
+<ul>
+  <li>Pan + zoom</li>
+  <li>Node hover = quick label + severity badge</li>
+  <li>Click node = select and open details drawer</li>
+  <li>Click edge = relationship explanation ("Why this edge exists")</li>
+  <li>Focus mode: Focus on selected identity; Show 1-hop neighborhood; Show toxic paths only</li>
+</ul>
+
+<h3>Filters + Toggles (Left Sidebar)</h3>
+<ul>
+  <li>Entity types: User / Group / App / Device / Policy</li>
+  <li>Overlay toggles: Show ISPM findings overlay; Show ITDR threat overlay</li>
+  <li>Severity filter (overlays only)</li>
+  <li>Edge type toggles</li>
+  <li>Search: user email / group name / app name / device name / finding ID</li>
+</ul>
+
+<h3>Actions</h3>
+<ul>
+  <li>Export graph view (CSV/JSON + optional PNG)</li>
+  <li>Export paths (toxic/threat paths only)</li>
+  <li>Open recommendation (navigate to Finding detail)</li>
+  <li>Open in Admin Console (deep link)</li>
+</ul>
+
+<h3>Threat Detection Overlay</h3>
+<p><strong>When it appears:</strong> Only when ITDR has correlatable signals. If none: "No related ITDR alerts" empty state; posture findings still visible.</p>
+<p><strong>What gets highlighted:</strong> Node highlights (implicated identity/app/device); Path highlight (graph traversal to sensitive access surface); Edge highlights (relationships enabling the path).</p>
+<p><strong>Threat "why" copy:</strong> Each highlighted path includes plain-language explanation connecting ITDR alert → identity → posture gap → access surface.</p>
+
+<h3>Node Detail Drawer</h3>
+<p><strong>Tabs:</strong></p>
+<ol>
+  <li><strong>Summary</strong> — Entity type + name; Worst severity</li>
+  <li><strong>Relationships</strong> — Table of outgoing/incoming edges</li>
+  <li><strong>Posture findings</strong> — Linked findings; CTA: View recommendation</li>
+  <li><strong>Threat context (ITDR)</strong> — Linked alerts; CTA: Open in ITDR</li>
+  <li><strong>Recommended actions</strong> — Steps from linked findings (recommend-only MVP)</li>
+</ol>
+
+<h3>Toxic Pattern Templates (Rule-Based, MVP)</h3>
+<table>
+  <thead><tr><th>Pattern</th><th>Flag</th></tr></thead>
+  <tbody>
+    <tr><td>Admin + no MFA + high-value app access</td><td><span class="badge badge-critical">Critical path</span></td></tr>
+    <tr><td>Broad group → many apps + admin member</td><td><span class="badge badge-high">High</span></td></tr>
+    <tr><td>Service account → admin group</td><td><span class="badge badge-critical">Critical</span></td></tr>
+    <tr><td>OAuth broad scope + inactive owner</td><td><span class="badge badge-high">High</span></td></tr>
+  </tbody>
+</table>
+
+<h3>Empty States</h3>
+<table>
+  <thead><tr><th>State</th><th>Headline</th><th>Body</th><th>Primary action</th></tr></thead>
+  <tbody>
+    <tr><td>No filter matches</td><td>No results for current filters</td><td>Adjust filters to load identities and relationships</td><td>Reset filters</td></tr>
+    <tr><td>No ITDR, posture exists</td><td>No related ITDR alerts</td><td>View posture findings to see recommended next steps</td><td>Show findings overlay</td></tr>
+    <tr><td>No posture for node</td><td>No open posture findings</td><td>This entity isn't currently flagged</td><td>Go to identity inventory</td></tr>
+  </tbody>
+</table>
+
+<h3>Open Questions for Graph Explorer v1</h3>
+<ol>
+  <li>Node types in v1: User/Group/App/Device/Policy only, or Admin capability as first-class node?</li>
+  <li>ITDR overlay: latest alerts only or time window (e.g., past 30 days)?</li>
+  <li>Toxic path computation: rule/template path (deterministic, v1 recommended) vs ML/heuristic?</li>
+  <li>Default graph scope: 1-hop, 2-hop, or top N risky nodes?</li>
+</ol>
+
+<h3>Updated User Flow (with Graph Explorer)</h3>
+<pre>Admin opens ISPM → Dashboard
+Dashboard → Findings / Posture score / Identity inventory / Priority action → Finding detail
+Findings → "View relationships graph" → Graph explorer
+Identity inventory → "Open in graph" → Graph explorer
+Finding detail → "View relationships graph" → Graph explorer
+Graph explorer → Select node / Show toxic/threat paths → Node detail drawer
+Node detail drawer → Open recommendation → Finding detail / recommendation
+Node detail drawer → View ITDR context → ITDR alert view
+Recommendation → Export (CSV/PDF)
+ITDR → Posture context → Recommendation</pre>
+
+<!-- SECTION 8 -->
+<h2 id="figma">8. Figma Deliverables</h2>
+
+<table>
+  <thead><tr><th>Deliverable</th><th>URL</th><th>Contents</th></tr></thead>
+  <tbody>
+    <tr>
+      <td><strong>ISPM MVP user flow (FigJam)</strong></td>
+      <td><a href="https://www.figma.com/board/sMHCYq57mOg5AYWJkRWXKW">Open in Figma</a></td>
+      <td>Full flow incl. Graph Explorer (original + updated diagram)</td>
+    </tr>
+    <tr>
+      <td><strong>ISPM Screens MVP (Figma Design)</strong></td>
+      <td><a href="https://www.figma.com/design/nENPazFud3w6mCy5Phzgdj">Open in Figma</a></td>
+      <td>Pages 01–05 with Circuit components (Page Header, Status Card, Data Table, Drawer)</td>
+    </tr>
+    <tr>
+      <td><strong>Workspace</strong></td>
+      <td>JumpCloud org</td>
+      <td>organization::853017350497484199</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Screens not yet in Figma (specified, pending):</strong> Admin posture, MFA posture, Lifecycle, SSO &amp; Apps, Device + Identity, Policy &amp; Config, Reports, Settings, Graph Explorer screen.</p>
+
+<!-- SECTION 9 -->
+<h2 id="open-questions">9. Open Questions &amp; Phase 2 Items</h2>
+
+<h3>Open Questions</h3>
+<ol>
+  <li>Draft finding list from strategy Google Doc — map each to ship v1 / defer / ITDR overlap</li>
+  <li>Graph Explorer: 4 design decisions (node types, ITDR window, path algorithm, default hop depth)</li>
+  <li>Posture score weighting — fixed vs admin-configurable in MVP?</li>
+  <li>SSO-008 (shadow AI OAuth) — does JumpCloud SSO data support sufficiently?</li>
+</ol>
+
+<h3>Phase 2</h3>
+<ul>
+  <li>Auto-remediation for low-risk fixes</li>
+  <li>Scheduled email reports</li>
+  <li>ITSM integration (Jira/ServiceNow)</li>
+  <li>Entra/AWS read-only connectors (hybrid posture)</li>
+  <li>Custom finding rules</li>
+  <li>Saved filter views on Findings hub</li>
+  <li>Target score configuration</li>
+  <li>Graph Explorer: 2-hop default, ML path scoring</li>
+</ul>
+
+<!-- APPENDIX A -->
+<h2 id="appendix-a">10. Appendix A: Complete Finding Catalog (56 Types)</h2>
+
+<h3>5A. Authentication &amp; MFA (12)</h3>
+<table>
+  <thead><tr><th>ID</th><th>Finding</th><th>Default severity</th></tr></thead>
+  <tbody>
+    <tr><td>MFA-001</td><td>Users without MFA enrolled</td><td>High</td></tr>
+    <tr><td>MFA-002</td><td>Admin users without MFA</td><td>Critical</td></tr>
+    <tr><td>MFA-003</td><td>MFA policy not enforced org-wide</td><td>High</td></tr>
+    <tr><td>MFA-004</td><td>Users exempt from MFA policy</td><td>Medium</td></tr>
+    <tr><td>MFA-005</td><td>Stale MFA enrollment (inactive user)</td><td>Medium</td></tr>
+    <tr><td>MFA-006</td><td>Password-only SSO apps</td><td>High</td></tr>
+    <tr><td>MFA-007</td><td>Weak password policy</td><td>Medium</td></tr>
+    <tr><td>MFA-008</td><td>No password expiration / rotation where required</td><td>Low</td></tr>
+    <tr><td>MFA-009</td><td>Session timeout too long</td><td>Medium</td></tr>
+    <tr><td>MFA-010</td><td>Users with failed MFA enrollments pending</td><td>Medium</td></tr>
+    <tr><td>MFA-011</td><td>Break-glass / emergency accounts without controls</td><td>Critical</td></tr>
+    <tr><td>MFA-012</td><td>RADIUS/LDAP auth without MFA backstop</td><td>High</td></tr>
+  </tbody>
+</table>
+
+<h3>5B. Privilege &amp; Admin (10)</h3>
+<table>
+  <thead><tr><th>ID</th><th>Finding</th><th>Default severity</th></tr></thead>
+  <tbody>
+    <tr><td>PRIV-001</td><td>Excessive organization administrators</td><td>Critical</td></tr>
+    <tr><td>PRIV-002</td><td>Admin users inactive 30+ days</td><td>High</td></tr>
+    <tr><td>PRIV-003</td><td>Admin users inactive 90+ days</td><td>Critical</td></tr>
+    <tr><td>PRIV-004</td><td>Users in admin group without business justification tag</td><td>Medium</td></tr>
+    <tr><td>PRIV-005</td><td>Nested admin-equivalent group memberships</td><td>High</td></tr>
+    <tr><td>PRIV-006</td><td>Service/bind accounts with admin-level group membership</td><td>Critical</td></tr>
+    <tr><td>PRIV-007</td><td>API/admin API keys without rotation policy</td><td>High</td></tr>
+    <tr><td>PRIV-008</td><td>Multiple users with full org admin</td><td>High</td></tr>
+    <tr><td>PRIV-009</td><td>Privileged group with no owner designated</td><td>Medium</td></tr>
+    <tr><td>PRIV-010</td><td>Admin role assigned directly vs. via group (hygiene)</td><td>Low</td></tr>
+  </tbody>
+</table>
+
+<h3>5C. Lifecycle &amp; Offboarding (8)</h3>
+<table>
+  <thead><tr><th>ID</th><th>Finding</th><th>Default severity</th></tr></thead>
+  <tbody>
+    <tr><td>LIFE-001</td><td>Suspended/disabled users still in privileged groups</td><td>Critical</td></tr>
+    <tr><td>LIFE-002</td><td>Suspended users still assigned to SSO apps</td><td>High</td></tr>
+    <tr><td>LIFE-003</td><td>Users inactive 90+ days with active status</td><td>Medium</td></tr>
+    <tr><td>LIFE-004</td><td>Users inactive 180+ days with active status</td><td>High</td></tr>
+    <tr><td>LIFE-005</td><td>Contractors past end date still active</td><td>High</td></tr>
+    <tr><td>LIFE-006</td><td>Users with no login ever but active + app access</td><td>Medium</td></tr>
+    <tr><td>LIFE-007</td><td>Orphaned group memberships</td><td>Low</td></tr>
+    <tr><td>LIFE-008</td><td>Offboarding checklist incomplete</td><td>High</td></tr>
+  </tbody>
+</table>
+
+<h3>5D. SSO &amp; Application Access (10)</h3>
+<table>
+  <thead><tr><th>ID</th><th>Finding</th><th>Default severity</th></tr></thead>
+  <tbody>
+    <tr><td>SSO-001</td><td>SSO app with no login in 90+ days</td><td>Low</td></tr>
+    <tr><td>SSO-002</td><td>SSO app assigned to "All Users" or overly broad group</td><td>Medium</td></tr>
+    <tr><td>SSO-003</td><td>SSO app without MFA requirement</td><td>High</td></tr>
+    <tr><td>SSO-004</td><td>Unused SSO application provisioned</td><td>Low</td></tr>
+    <tr><td>SSO-005</td><td>Users with excessive app assignments (&gt; N apps)</td><td>Medium</td></tr>
+    <tr><td>SSO-006</td><td>SSO app with weak SAML/OIDC config flags</td><td>High</td></tr>
+    <tr><td>SSO-007</td><td>OAuth/API token grants with broad scope</td><td>High</td></tr>
+    <tr><td>SSO-008</td><td>Shadow AI / unapproved AI app OAuth grants</td><td>High</td></tr>
+    <tr><td>SSO-009</td><td>SSO app assigned to suspended users</td><td>High</td></tr>
+    <tr><td>SSO-010</td><td>Missing app owner / unowned applications</td><td>Medium</td></tr>
+  </tbody>
+</table>
+
+<h3>5E. Device &amp; Identity Correlation (8)</h3>
+<table>
+  <thead><tr><th>ID</th><th>Finding</th><th>Default severity</th></tr></thead>
+  <tbody>
+    <tr><td>DEV-001</td><td>Admin user with no compliant device</td><td>Critical</td></tr>
+    <tr><td>DEV-002</td><td>Admin login from non-compliant device (recent)</td><td>Critical</td></tr>
+    <tr><td>DEV-003</td><td>User with SSO access but no managed/bound device</td><td>Medium</td></tr>
+    <tr><td>DEV-004</td><td>MFA enrolled but device non-compliant</td><td>High</td></tr>
+    <tr><td>DEV-005</td><td>Device policy drift on privileged users' devices</td><td>High</td></tr>
+    <tr><td>DEV-006</td><td>BYOD admin devices without required controls</td><td>High</td></tr>
+    <tr><td>DEV-007</td><td>Stale device still bound to active privileged user</td><td>Medium</td></tr>
+    <tr><td>DEV-008</td><td>Device check-in overdue for admin users</td><td>High</td></tr>
+  </tbody>
+</table>
+
+<h3>5F. Policy &amp; Configuration (8)</h3>
+<table>
+  <thead><tr><th>ID</th><th>Finding</th><th>Default severity</th></tr></thead>
+  <tbody>
+    <tr><td>POL-001</td><td>Default / weak org security policy in use</td><td>Medium</td></tr>
+    <tr><td>POL-002</td><td>Conditional access rule disabled or misconfigured</td><td>High</td></tr>
+    <tr><td>POL-003</td><td>Missing geo/network restrictions for admins</td><td>Medium</td></tr>
+    <tr><td>POL-004</td><td>LDAP/RADIUS integration exposed misconfiguration</td><td>High</td></tr>
+    <tr><td>POL-005</td><td>Directory sync misconfiguration flags</td><td>Medium</td></tr>
+    <tr><td>POL-006</td><td>Logging/audit retention below recommended</td><td>Low</td></tr>
+    <tr><td>POL-007</td><td>External admin portal access without IP restriction</td><td>Medium</td></tr>
+    <tr><td>POL-008</td><td>Policy version drift across device groups</td><td>Medium</td></tr>
+  </tbody>
+</table>
+
+<p><strong>Total: 56 finding types across 6 categories.</strong></p>
+
+<!-- APPENDIX B -->
+<h2 id="appendix-b">11. Appendix B: Competitive Comparison Tables</h2>
+
+<h3>JumpCloud MVP vs Key Competitors (Summary)</h3>
+<table>
+  <thead><tr><th>Capability</th><th>Okta ISPM</th><th>Entra</th><th>Duo</th><th>JumpCloud MVP</th></tr></thead>
+  <tbody>
+    <tr><td>SMB IT admin fit</td><td>Poor</td><td>Good (MS)</td><td>Good</td><td><strong>Target</strong></td></tr>
+    <tr><td>JumpCloud-native findings</td><td>N/A</td><td>N/A</td><td>Partial</td><td><strong>Full</strong></td></tr>
+    <tr><td>Device + identity</td><td>Weak</td><td>Weak</td><td>Medium</td><td><strong>Strong</strong></td></tr>
+    <tr><td>Auto-remediation</td><td>Workflows</td><td>Manual</td><td>Some</td><td><strong>No (MVP)</strong></td></tr>
+    <tr><td>ITDR</td><td>Separate</td><td>Identity Protection</td><td>Bundled</td><td><strong>Already live</strong></td></tr>
+    <tr><td>AI agents</td><td>Leader</td><td>Emerging</td><td>Weak</td><td><strong>Gap</strong></td></tr>
+    <tr><td>Graph / explorer</td><td>Identity graph</td><td>Limited</td><td>Limited</td><td><strong>Graph Explorer (planned P2)</strong></td></tr>
+  </tbody>
+</table>
+
+<h3>vs Okta ISPM</h3>
+<p><span class="badge badge-win">Win:</span> No integration project; device correlation; ITDR live.<br>
+<span class="badge badge-critical">Lose:</span> AI agent discovery, AWS/Entra/Salesforce depth, automated remediation, identity graph maturity.</p>
+
+<h3>vs Entra Secure Score</h3>
+<p><span class="badge badge-win">Win:</span> Cross-platform device posture; non-Microsoft shops; unified directory + MDM.<br>
+<span class="badge badge-critical">Lose:</span> "Free" for Entra-heavy orgs; recommendation engine maturity.</p>
+
+<h3>vs Duo Advantage</h3>
+<p><span class="badge badge-win">Win:</span> Directory as system of record; broader policy/device surface.<br>
+<span class="badge badge-critical">Lose:</span> Polished posture score UX; MFA-effectiveness analytics; AD Defense.</p>
+
+<h3>vs Enterprise ISPM (Veza, Permiso, Saviynt)</h3>
+<p><span class="badge badge-win">Win:</span> Time-to-value; persona fit; no connector program.<br>
+<span class="badge badge-critical">Lose:</span> Entitlement-graph depth — not the fight in v1.</p>
+
+<hr>
+
+<p class="meta"><em>End of document. Generated from full ISPM research conversation — June 16, 2026.</em></p>
+
+</body>
+</html>
